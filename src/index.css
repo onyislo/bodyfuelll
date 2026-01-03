@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gym-black text-white font-sans overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-gym-red text-white font-bold rounded-none hover:bg-red-700 transition duration-300 uppercase tracking-wider skew-x-[-10deg] inline-block;
+  }
+  .btn-secondary {
+    @apply px-6 py-3 bg-transparent border-2 border-white text-white font-bold rounded-none hover:bg-white hover:text-gym-black transition duration-300 uppercase tracking-wider skew-x-[-10deg] inline-block;
+  }
+  .gym-container {
+    @apply container mx-auto px-4;
+  }
+  .section-title {
+    @apply text-4xl md:text-5xl font-display font-black text-white mb-8 uppercase italic;
+  }
+}
